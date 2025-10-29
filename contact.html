@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/output.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- header -->
+<header class="bg-[#0D0D0D] h-[80px] flex justify-center items-center">
+        <div class="w-[100%] max-w-[1280px] flex justify-between items-center gap-[64px] px-10" >
+            <a href="./index.html" class="flex w-[306px] h-[80px] justify-start items-center border-[#252525] lg:border-[0px_2px_0px_0px]">
+                <img class="hidden lg:inline-block" src="./imgs/Logo.svg" alt="" aria-hidden="true">
+                <img class="inline-block lg:hidden" src="./imgs/miniWhiteLogo.png" width="40px" height="40px" alt="" aria-hidden="true">
+            </a>
+            <div class="absolute top-[0px] left-0 py-10 gap-[50px] w-full flex flex-col justify-between items-center bg-[#0d0d0d] transform-[translateY(-100%)] transition-all duration-500  z-[1] lg:z-[1] lg:flex lg:static lg:py-0 lg:flex-row lg:transform-[translateY(-0%)] lg:gap-0 lg:z-30 lg:duration-[0s]" id="togglerMenu">
+            <nav class="text-white text-[16px] uppercase tracking-[0px] flex gap-[50px] flex-col text-center lg:flex-row">
+                <a href="#" class="transition-colors duration-300 hover:text-[#FFD2A4]">home</a>
+                <a href="#" class="transition-colors duration-300 hover:text-[#FFD2A4]">about us</a>
+                <a href="#" class="transition-colors duration-300 hover:text-[#FFD2A4]">sermon</a>
+                <a href="#" class="transition-colors duration-300 hover:text-[#FFD2A4]">blog</a>
+            </nav>
+            <a href="#" class="uppercase bg-[#FFD2A4] text-[16px] text-[#1C1D28] rounded-[12px] h-[56px] w-[180px] flex justify-center items-center transition-opacity duration-300 hover:opacity-[0.8]">
+                Contact Us
+            </a>
+            </div>
+            <label for="toggler" class="flex items-center justify-center p-[6px_8px] bg-[#FFD2A4] text-[#1c1d28] text-[22px] lg:hidden rounded-[4px]">
+                <input type="checkbox" id="toggler" class="hidden" onclick="toggler(this)">
+                <span class="fa fa-bars"></span>
+            </label>
+            <label for="toggler" class="fixed w-full h-full top-0 left-0 transform-[translateY(-100%)] transition-all duration-500" id="togglerBg">
+                <div class="block bg-[#0d0d0d] opacity-[0.5] h-[100%] w-[100%]"></div>
+            </label>
+        </div>
+     </header>
+    <!-- hero -->
+
+
+
+
+
+
+
+
+
+
+     <!-- body -->
+
+
+
+
+
+
+
+
+
+
+     <!-- cta -->
+
+
+
+
+
+
+
+
+
+     
+<!-- Footer  -->
+     <footer class="bg-[#1C1D28] text-white flex justify-center items-center py-12">
+       <div class="max-w-[1280px] flex flex-col items-center w-full gap-5 sm:grid sm:grid-cols-3 lg:flex justify-between lg:gap-[50px] px-10">
+         <ul class="text-[12px] uppercase flex flex-col gap-4 lg:gap-[36px]">
+            <li>
+                <a href="#">
+                    <img src="./imgs/LogoGold.svg" alt="" aria-hidden="true">
+                </a>
+            </li>
+            <li>
+                <p>
+                    © Copyright Finsweet 2022
+                </p>
+            </li>
+            <li class="flex flex-col gap-[10px]">
+                <p>(480) 555-0103</p>
+                <p>4517 Washington Ave. </p>
+                <p>finsweet@example.com</p>
+            </li>
+        </ul>
+
+        <ul class="text-[12px] flex flex-col gap-2 lg:gap-[35px]">
+            <p class="text-[16px]">Quicklinks</p>
+            <div class="flex flex-col gap-3 lg:gap-[20px]">
+                <li>
+                  <a class="text-[12px] uppercase transition-colors duration-300 hover:text-[#ffd2a4]" href="#">about us</a>
+                </li>
+                <li>
+                    <a class="text-[12px] uppercase transition-colors duration-300 hover:text-[#ffd2a4]" href="#">sermons</a>
+                </li>
+                <li>
+                    <a class="text-[12px] uppercase transition-colors duration-300 hover:text-[#ffd2a4]" href="#">events</a>
+                </li>
+                <li>
+                    <a class="text-[12px] uppercase transition-colors duration-300 hover:text-[#ffd2a4]" href="#">blog</a>
+                </li>
+            </div>
+        </ul>
+
+        <div class="flex gap-2 lg:gap-[30px] flex-col  lg:mr-25">
+            <p class="text-[16px]">Connect</p>
+            <ul class="flex flex-col sm:flex-row gap-[20px]">
+                    <a href="#" class="text-[#FFD2A4]">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="#" class="text-[#FFD2A4]">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-[#FFD2A4]">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+            </ul>
+        </div>
+
+        <form class="flex flex-col gap-[43px] max-w-full col-span-full w-full lg:max-w-[550px]" method="post">
+            <h2 class="uppercase font-bold text-[32px] hidden lg:inline-block">
+                Subscribe to get Latest <br>Updates and News
+            </h2>
+            <div class="w-full lg:max-w-[600px] h-[64px] relative">
+                <input class="border-1 outline-0 border-[#fff5] w-full h-full rounded-[12px] px-[18px] text-[16px]" type="email" name="email" placeholder="youremail@gmail.com">
+                <button class="absolute uppercase bg-[#ffd2a4] rounded-[12px] text-[#1c1d28] right-0 top-0 w-full max-w-[120px] xl:max-w-[201px] h-full flex justify-center items-center transition-opacity duration-300 hover:opacity-[0.75]" type="submit">
+                    Subscribe
+                </button>
+            </div>
+        </form>
+
+       </div>
+     </footer>
+</body>
+</html>
